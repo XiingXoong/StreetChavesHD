@@ -87,8 +87,8 @@ Mantenha `DDraw.dll` e `dgVoodoo.conf` sempre na mesma pasta do `Chaves.exe`.
 
 ## Requisitos e observações
 
-- Windows 7 ou superior
-- Placa de vídeo com suporte a Direct3D 11
+- Windows 7 ou superior (o dgVoodoo2 v2.87.8 exige no mínimo Windows Vista/7)
+- Placa de vídeo com suporte a DirectX feature level 10.0 ou superior (11.0 recomendado)
 - A tela cheia abre sempre no monitor principal e usa a resolução atual dele
 - A janela só é centralizada na abertura; se mudar a resolução com o jogo aberto, ela não se recentraliza sozinha
 - O jogo continua sendo 4:3 esticado para preencher a tela; em 16:9 a distorção é bem mais suave do que em 21:9
@@ -106,6 +106,14 @@ Resumo das alterações no binário:
 
 Os detalhes técnicos completos, endereços, bytes e o script `patch.js` estão em [`patch/README.md`](patch/README.md).
 
+## Licença
+
+As regras são separadas por parte, tudo explicado em [`LICENSE.md`](LICENSE.md):
+
+- **Patch, scripts, documentação e screenshots:** MIT License (use, modifique e redistribua mantendo o crédito).
+- **Jogo original (`Chaves.exe` original, mídias, manual):** pertencem ao Cybergamba, freeware e sem uso comercial. Este projeto não é afiliado ao autor nem aos detentores dos personagens.
+- **`DDraw.dll`:** componente não modificado do dgVoodoo2, de Dege, redistribuído conforme a licença do autor.
+
 ## Estrutura do repositório
 
 ```
@@ -113,6 +121,7 @@ Chaves.exe            executável patchado
 DDraw.dll             proxy DirectDraw do dgVoodoo2 2.87.8 (x86)
 dgVoodoo.conf         configuração do wrapper
 STREET CHAVES.txt     manual original do jogo
+LICENSE.md            licenças e créditos (patch, jogo original e dgVoodoo2)
 Animacoes/ Cenarios/ Efeitos/ Falas/ Lutadores/ Musicas/ Rostos/ Sons/   arquivos do jogo
 patch/                script de patch, gerador de config e documentação técnica
 screenshots/          imagens acima
